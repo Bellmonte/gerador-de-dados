@@ -4,7 +4,7 @@
     "seed": 42,
     "meses": 36,
     "inicio": "2024-01-01",
-    "hoje": "2026-12-13",
+    "hoje": "2026-12-15",
     "linhas": 48000,
     "clientes": 140,
     "produtos": 24,
@@ -12,7 +12,7 @@
     "colunas_origem": false
   },
   "linhas": {
-    "dim_calendario": 1078,
+    "dim_calendario": 1080,
     "dim_produto": 24,
     "dim_cliente": 140,
     "dim_vendedor": 16,
@@ -21,11 +21,11 @@
   },
   "somas": {
     "fato_vendas": {
-      "quantidade": 376312,
-      "receita_bruta": 111055542.61,
-      "receita_liquida": 103915665.31,
-      "custo_total": 61559736.86,
-      "margem": 42355928.45
+      "quantidade": 376843,
+      "receita_bruta": 111322713.97,
+      "receita_liquida": 104075211.17,
+      "custo_total": 61726598.53,
+      "margem": 42348612.64
     }
   }
 }
